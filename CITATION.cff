@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "Kavach-Eval: Indian-language prompt-injection and data-leak tests for AI assistants"
+authors:
+  - family-names: "Swain"
+    given-names: "Malaya Kumar"
+version: "0.1.0"
+date-released: "2026-11-12"
+license: Apache-2.0
+repository-code: "https://github.com/Malaya-kumar-swain/kavach-eval"
+url: "https://pypi.org/project/kavach-eval/"
+keywords:
+  - "prompt injection"
+  - "AI security"
+  - "red teaming"
+  - "Indic languages"
+  - "LLM evaluation"
